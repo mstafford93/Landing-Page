@@ -11,8 +11,8 @@ A created landing page that is responsive for different viewports. That advertis
 
 ## Features
 
-- Responsive design for different view ports
-- Hover effects on nav, buttons and selfie image. To improve user exerience.
+- Responsive design for different viewports.
+- Hover effects on nav, buttons and selfie image. To improve user experience.
 - Dropdown menu when viewed on smaller viewports
 
 ## Technologies
@@ -40,7 +40,7 @@ The website is hosted on Vercel.
 
 Visit the live version here:
 
-https://landing-page-9r2elea6n-mstafford93.vercel.app
+[Landing Page Link](https://landing-page-ten-smoky-85.vercel.app)
 
 ## Credits
 
