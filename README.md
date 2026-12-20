@@ -42,8 +42,13 @@ Visit the live version here:
 
 [Landing Page Link](https://landing-page-ten-smoky-85.vercel.app)
 
+## License
+
+This project is licensed under the terms of the MIT license.
+
 ## Credits
 
+Self made project by Matthew Stafford (Me)
 A Front-End Developer project to advertise myself and my skills
 
 
