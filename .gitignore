@@ -1,6 +1,4 @@
-# ==========================================
-# Node.js / JavaScript / TypeScript
-# ==========================================
+
 # Dependencies
 node_modules/
 jspm_packages/
@@ -39,9 +37,7 @@ lerna-debug.log*
 coverage/
 .nyc_output/
 
-# ==========================================
-# Windows
-# ==========================================
+
 # Thumbnail & folder metadata
 Thumbs.db
 Thumbs.db:encryptable
@@ -58,9 +54,7 @@ $RECYCLE.BIN/
 *.msp
 *.lnk
 
-# ==========================================
-# VS Code
-# ==========================================
+
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
