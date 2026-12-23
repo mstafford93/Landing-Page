@@ -7,7 +7,7 @@
 
 ## Overview
 
-A created landing page that is responsive for different viewports. That advertises myself and to get viewer to further engage with the page.
+I created landing page that is responsive for different viewports. That advertises myself and to get viewer to further engage with the page.
 
 ## Features
 
